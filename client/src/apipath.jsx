@@ -1,4 +1,4 @@
-export const BASE_URL = "http://localhost:5000/api";
+export const BASE_URL = "https://shimt-erp-1.onrender.com/api";
 
 export const API_PATHS = {
   LOGIN: `${BASE_URL}/auth/login`,
